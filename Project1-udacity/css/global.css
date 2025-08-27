@@ -1,0 +1,74 @@
+.image-container {
+    position: relative;
+    width: 100%;
+}
+
+.image {
+    width: 100%;
+    display: block;
+}
+
+.banner {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(8, 34, 101, 0.7);
+    padding: 10px 20px;
+    box-sizing: border-box;
+}
+
+.banner-kochi {
+    color: #fff;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.banner-links {
+    display: flex;
+    gap: 15px;
+}
+
+.banner-home {
+    color: rgb(224, 229, 134);
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.banner-contact {
+    color: rgb(224, 229, 134);
+    font-weight: normal;
+    font-size: 16px;
+}
+
+.text-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    width: 80%;
+}
+
+.footer {
+    background-color: black;
+    color: white;
+    height: 40px;
+    text-align: center;
+
+
+
+}
+figure {
+  text-align: center;
+  margin: 20px auto;
+}
+
+figcaption {
+  font-size: 0.9em;
+  color: #555;
+  margin-top: 8px;
+}
